@@ -1,0 +1,178 @@
+{
+    "appTitle" : "FH Busines",
+    "@appTitle": {
+        "description": "The title of the application, shown in the app bar"
+    },
+    "login": "Login",
+    "@login": {
+        "description": "Button text for login"
+    },
+    "welcomeBack": "Welcome Back",
+    "@welcomeBack": {
+        "description": "Heading displayed at the top of the login page"
+    },
+    "emailOrPhone": "Email / Phone Number",
+    "@emailOrPhone": {
+        "description": "Label for the email or phone number input field"
+    },
+    "enterEmailOrPhoneError": "Please enter your email or phone number",
+    "@enterEmailOrPhoneError": {
+        "description": "Validation message when email or phone number field is empty"
+    },
+    "password": "Password",
+    "@password": {
+        "description": "Label for the password input field"
+    },
+    "enterPasswordError": "Please enter your password",
+    "@enterPasswordError": {
+        "description": "Validation message when password field is empty"
+    },
+    "login": "Login",
+    "@login": {
+        "description": "Text on the login button"
+    },
+    "dontHaveAccount": "Don’t have an account?",
+    "@dontHaveAccount": {
+        "description": "Text displayed before the signup link"
+    },
+    "signUp": "Sign up",
+    "@signUp": {
+        "description": "Text for navigating to the registration page"
+    },
+    "history": "History",
+    "@history": {
+        "description": "Heading for the list of popular services"
+    },
+    "settingsTitle": "Settings",
+    "@settingsTitle": {
+        "description": "Title for the settings page app bar"
+    },
+   "createAccount": "Create Account",
+    "@createAccount": {
+        "description": "Heading displayed at the top of the registration page"
+    },
+    "fullName": "Full Name",
+    "@fullName": {
+        "description": "Label for the full name input field"
+    },
+    "enterNameError": "Enter name",
+    "@enterNameError": {
+        "description": "Validation message when full name field is empty"
+    },
+    "enterPhoneError": "Please enter your phone number",
+    "@enterPhoneError": {
+        "description": "Validation message when phone number field is empty"
+    },
+    "email": "Email",
+    "@email": {
+        "description": "Label for the email input field"
+    },
+    "enterEmailError": "Enter email",
+    "@enterEmailError": {
+        "description": "Validation message when email field is empty"
+    },
+    "password": "Password",
+    "@password": {
+        "description": "Label for the password input field"
+    },
+    "enterPasswordError": "Enter password",
+    "@enterPasswordError": {
+        "description": "Validation message when password field is empty"
+    },
+    "phone": "Phone",
+    "@phone": {
+        "description": "Label for user's phone number in profile page"
+    },
+    "register": "Register",
+    "@register": {
+        "description": "Text on the register button"
+    },
+    "alreadyHaveAccount": "Already have an account?",
+    "@alreadyHaveAccount": {
+        "description": "Text displayed before the login link"
+    },
+    "guestName": "Guest",
+    "@guestName": {
+        "description": "Default name to show if user name is empty"
+    },
+    "notifications": "Notifications",
+    "@notifications": {
+        "description": "Title for notifications setting in settings page"
+    },
+    "privacySecurity": "Privacy & Security",
+    "@privacySecurity": {
+        "description": "Title for privacy and security settings"
+    },
+    "language": "Language",
+    "@language": {
+        "description": "Title for language selection setting"
+    },
+    "english": "English",
+    "@english": {
+        "description": "Current language display in settings page"
+    },
+    "theme": "Theme",
+    "@theme": {
+        "description": "Title for theme setting"
+    },
+    "about": "About",
+    "@about": {
+        "description": "Title for about page in settings"
+    },
+    "profileTitle": "Profile",
+    "@profileTitle": {
+        "description": "Title for the profile page app bar"
+    },
+    "phone": "Phone",
+    "@phone": {
+        "description": "Label for user's phone number in profile page"
+    },
+    "verified": "Verified",
+    "@verified": {
+        "description": "Label for user's verification status in profile page"
+    },
+    "yes": "Yes",
+    "@yes": {
+        "description": "Text to display for positive/true verification status"
+    },
+    "no": "No",
+    "@no": {
+        "description": "Text to display for negative/false verification status"
+    },
+    "userId": "User ID",
+    "@userId": {
+        "description": "Label for user's unique ID in profile page"
+    },
+    "logout": "Logout",
+    "@logout": {
+        "description": "Text for the logout button in profile page"
+    },
+    "guestInitial": "U",
+    "@guestInitial": {
+        "description": "Initial to display if user name is empty"
+    },
+
+    "login": "Login",
+    "@login": {
+        "description": "Text for navigating to the login page"
+    },
+    "shopName": "Shop Name",
+    "@shopName": {
+        "description": "Label for the business/shop name field in forms and profile"
+    },
+
+    "address": "Address",
+    "@address": {
+        "description": "Label for the full business address field"
+    },
+
+    "pincode": "Pincode",
+    "@pincode": {
+        "description": "Label for the postal/area code field of the business"
+    },
+
+    "serviceType": "Service Type",
+    "@serviceType": {
+        "description": "Label for the type of service provided by the business (e.g., electrician, plumber)"
+    }
+}

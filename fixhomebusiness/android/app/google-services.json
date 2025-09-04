@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1096972786181",
+    "project_id": "fixhome-6a68c",
+    "storage_bucket": "fixhome-6a68c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1096972786181:android:7fac86f9afbf7bd6d61a6c",
+        "android_client_info": {
+          "package_name": "com.tecxzo.fixhome"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApg8MVgpdal9wAOGUPl6Z19laGu56nOOE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1096972786181:android:474eabb84d475548d61a6c",
+        "android_client_info": {
+          "package_name": "com.tecxzo.fixhomebusiness"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApg8MVgpdal9wAOGUPl6Z19laGu56nOOE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
